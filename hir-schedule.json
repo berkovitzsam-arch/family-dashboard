@@ -1,36 +1,36 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-06T14:03:29.238Z",
+  "checkedAt": "2026-11-13T14:01:51.756Z",
   "services": [
     {
-      "at": "2026-11-06T06:45:00-05:00",
+      "at": "2026-11-13T06:45:00-05:00",
       "label": "Shacharit",
       "minyan": "main",
-      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November6-7.pdf"
+      "sourceUrl": "https://www.thebayit.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-01"
     },
     {
-      "at": "2026-11-06T16:38:00-05:00",
+      "at": "2026-11-13T16:31:00-05:00",
       "label": "Mincha & Kabbalat Shabbat",
       "minyan": "main",
-      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November6-7.pdf"
+      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November13-14.pdf"
     },
     {
-      "at": "2026-11-07T09:00:00-05:00",
+      "at": "2026-11-14T09:00:00-05:00",
       "label": "Shacharit",
       "minyan": "main",
-      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November6-7.pdf"
+      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November13-14.pdf"
     },
     {
-      "at": "2026-11-07T16:20:00-05:00",
+      "at": "2026-11-14T16:10:00-05:00",
       "label": "Mincha",
       "minyan": "main",
-      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November6-7.pdf"
+      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November13-14.pdf"
     },
     {
-      "at": "2026-11-07T17:20:00-05:00",
+      "at": "2026-11-14T17:13:00-05:00",
       "label": "Maariv",
       "minyan": "main",
-      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November6-7.pdf"
+      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November13-14.pdf"
     }
   ]
 }

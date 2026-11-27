@@ -1,36 +1,36 @@
 {
   "version": 1,
-  "checkedAt": "2026-11-20T14:03:02.865Z",
+  "checkedAt": "2026-11-27T14:02:14.813Z",
   "services": [
     {
-      "at": "2026-11-20T06:45:00-05:00",
+      "at": "2026-11-27T06:45:00-05:00",
       "label": "Shacharit",
       "minyan": "main",
       "sourceUrl": "https://www.thebayit.org/calendar?date_start=specific+date&date_start_x=0&date_start_date=2026-11-01"
     },
     {
-      "at": "2026-11-20T16:26:00-05:00",
+      "at": "2026-11-27T16:22:00-05:00",
       "label": "Mincha/Kab. Shabb.",
       "minyan": "main",
-      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November20-21.pdf"
+      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November27-28.pdf"
     },
     {
-      "at": "2026-11-21T09:00:00-05:00",
+      "at": "2026-11-28T09:00:00-05:00",
       "label": "Shacharit",
       "minyan": "main",
-      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November20-21.pdf"
+      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November27-28.pdf"
     },
     {
-      "at": "2026-11-21T16:05:00-05:00",
+      "at": "2026-11-28T16:00:00-05:00",
       "label": "Mincha",
       "minyan": "main",
-      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November20-21.pdf"
+      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November27-28.pdf"
     },
     {
-      "at": "2026-11-21T17:08:00-05:00",
+      "at": "2026-11-28T17:04:00-05:00",
       "label": "Maariv",
       "minyan": "main",
-      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November20-21.pdf"
+      "sourceUrl": "https://images.shulcloud.com/111/uploads/bulletin/2026/November27-28.pdf"
     }
   ]
 }
